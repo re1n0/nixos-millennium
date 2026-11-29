@@ -5,13 +5,13 @@
 }:
 stdenvNoCC.mkDerivation {
   pname = "material-theme-steam";
-  version = "0-unstable-2026-11-18";
+  version = "0-unstable-2026-11-27";
 
   src = fetchFromGitHub {
     owner = "kuska1";
     repo = "Material-Theme";
-    rev = "114522b6db129a6f87eb4eb89195ef277656ac20";
-    hash = "sha256-kwkPJephYypw1DgvQzQ5HBiJwS/A1bMFTj39w59GcKk=";
+    rev = "0773d675851369f1bae2277749787079f2b9cea8";
+    hash = "sha256-iTgLI8j8UNY0yOUMFF4EZAbShpwSGVEf8zKOoHhsovM=";
   };
 
   installPhase = ''
