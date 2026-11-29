@@ -5,13 +5,13 @@
 }:
 stdenvNoCC.mkDerivation {
   pname = "space-theme-steam";
-  version = "20250912-unstable-2026-11-12";
+  version = "20250912-unstable-2026-11-26";
 
   src = fetchFromGitHub {
     owner = "SpaceTheme";
     repo = "Steam";
-    rev = "65bc106e8a1fe04c359d5b9d5c6f00e4081506ef";
-    hash = "sha256-TjPGjKQLicT6nKp1iqKtNmHpeKhXZIekAmfZCLhFHic=";
+    rev = "a4a32ec19c6597cb739cbf347bd33bf5451cb47a";
+    hash = "sha256-bByEkrXwDqZBa0MSbUdJEFTweloxJ5N+wHxafmBCorU=";
   };
 
   installPhase = ''
