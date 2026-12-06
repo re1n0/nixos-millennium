@@ -11,7 +11,7 @@ stdenvNoCC.mkDerivation (finalAttrs: {
     owner = "tkashkin";
     repo = "Adwaita-for-Steam";
     rev = finalAttrs.version;
-    hash = "sha256-wH0z2LZ94j5ErRI40f9IRBJXJ6yuL+NLgjmj9G8odxU=";
+    hash = "sha256-BflUVdtuAEDhtoEkF9w0JntaKVUNud3prxMGDST+Tkk=";
   };
 
   installPhase = ''
