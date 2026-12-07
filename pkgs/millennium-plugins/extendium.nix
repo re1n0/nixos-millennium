@@ -5,6 +5,7 @@
   bun,
   nodejs,
   fetchFromGitHub,
+  rsass,
 }: let
   version = "2.0.5";
 
@@ -18,7 +19,7 @@
   node_modules = fetchBunDeps {
     pname = "extendium-bun-deps";
     inherit version src;
-    hash = "sha256-5P4SUHJJECbmbD/kj+63HSUzruJ70xjjbwToXOGLgyE=";
+    hash = "sha256-nATknnTycoNDIKjsciz9FyzqZuIbzk2r+jItNgRQCQw=";
   };
 in
   stdenv.mkDerivation {
@@ -28,6 +29,7 @@ in
     nativeBuildInputs = [
       bun
       nodejs
+      rsass
     ];
 
     buildPhase = ''
@@ -43,7 +45,8 @@ in
       patchShebangs node_modules
 
       export HOME=$TMPDIR
-      bun run build
+      rsass ./public/extendium.scss --style=compressed
+      bun run millennium-ttc --build prod
 
       runHook postBuild
     '';
