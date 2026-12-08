@@ -33,7 +33,7 @@ stdenv.mkDerivation (finalAttrs: {
       src
       ;
     fetcherVersion = 4;
-    hash = "sha256-Kx3ORmqrt0JxZ2WWhcglcQJKPU4sCPsQLoWb5gyJOuE=";
+    hash = "sha256-0gWctejYhNNAXI49eh9D08y1xStqjGgB8a6EcYKTx7s=";
   };
 
   buildPhase = ''
