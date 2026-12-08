@@ -5,6 +5,7 @@
   bun,
   nodejs,
   fetchFromGitHub,
+    rsass,
 }: let
   version = "2.1.1";
 
@@ -18,7 +19,7 @@
   node_modules = fetchBunDeps {
     pname = "achievement-groups-bun-deps";
     inherit version src;
-    hash = "sha256-oPEYcIjFIQgu3IB7Jol/Zbr0vc9i6WgrzJukGhEalIY=";
+    hash = "sha256-ZmtyzHZoF3bCHZnuLPxLYifsjhq6qLown2JY2eoZhsc=";
   };
 in
   stdenv.mkDerivation {
@@ -28,6 +29,7 @@ in
     nativeBuildInputs = [
       bun
       nodejs
+            rsass
     ];
 
     buildPhase = ''
@@ -43,7 +45,8 @@ in
       patchShebangs node_modules
 
       export HOME=$TMPDIR
-      bun run build
+      rsass ./public/achievements.scss --style=compressed
+      bun run millennium-ttc --build prod
 
       runHook postBuild
     '';
