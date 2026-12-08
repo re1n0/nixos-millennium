@@ -11,7 +11,7 @@ stdenvNoCC.mkDerivation {
     owner = "RoseTheFlower";
     repo = "MetroSteam";
     rev = "4e71ca7cf0b494e7dff6eeb4c4d3a75979d1db7d";
-    hash = "sha256-gM3zhkROVwzEqC2JZtoRbhwG8062OiY3oiZmbHE2hQM=";
+    hash = "sha256-O5jJw2FA1kVaVB1JByCeCb4Mv7cQ4U+aj38X8VJSN/A=";
   };
 
   installPhase = ''
