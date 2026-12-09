@@ -6,13 +6,13 @@
   fetchBunDeps,
   nodejs,
 }: let
-  version = "latest-unstable-2026-11-25";
+  version = "latest-unstable-2026-12-09";
 
   src = fetchFromGitHub {
     owner = "tyvsmith";
     repo = "steam-native-notifications";
-    rev = "baf3a6a743c2c61d65ab0c1701b12f766cb3fe0b";
-    hash = "sha256-wfX5ByDsGkg1KWxvACgz3wWEs10BHJ7JQqcsh1icFa0=";
+    rev = "bea6eb68a1ccc70b274341484bda74630a81fbab";
+    hash = "sha256-EUy9QC6S+D33MHfpuLI9dPmctMyU2lgnJ+CIyL8GphY=";
   };
 
   node_modules = fetchBunDeps {
