@@ -5,7 +5,7 @@
   bun,
   nodejs,
   fetchFromGitHub,
-    rsass,
+  rsass,
 }: let
   version = "2.1.1";
 
@@ -29,7 +29,7 @@ in
     nativeBuildInputs = [
       bun
       nodejs
-            rsass
+      rsass
     ];
 
     buildPhase = ''
