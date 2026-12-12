@@ -5,13 +5,13 @@
 }:
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "minimal-dark-for-steam";
-  version = "6.7.5";
+  version = "6.7.6";
 
   src = fetchFromGitHub {
     owner = "SaiyajinK";
     repo = "Minimal-Dark-for-Steam";
     rev = finalAttrs.version;
-    hash = "sha256-ll1ELhJm57zDvYluEGZWSAkVyaQ7v34ATHzFPpW2Ho8=";
+    hash = "sha256-roZPuruDbnlnjPFIxIDM2UKasapRAj9RTX553J3ZYMU=";
   };
 
   installPhase = ''
