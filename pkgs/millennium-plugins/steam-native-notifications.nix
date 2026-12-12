@@ -5,6 +5,7 @@
   bun,
   fetchBunDeps,
   nodejs,
+  libnotify,
 }: let
   version = "latest-unstable-2026-12-09";
 
@@ -29,6 +30,8 @@ in
       bun
       nodejs
     ];
+
+    buildInputs = [libnotify];
 
     buildPhase = ''
       runHook preBuild
