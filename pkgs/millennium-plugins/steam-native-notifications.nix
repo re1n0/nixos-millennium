@@ -7,13 +7,13 @@
   nodejs,
   libnotify,
 }: let
-  version = "latest-unstable-2026-12-14";
+  version = "latest-unstable-2026-12-18";
 
   src = fetchFromGitHub {
     owner = "tyvsmith";
     repo = "steam-native-notifications";
-    rev = "d8980f6579c4244e25df726cb3c7af324560eadf";
-    hash = "sha256-+nX9wZPxvz4llOmPx/KSJMn1xjo2lZEQkXrxYaN7n1I=";
+    rev = "08357f100ca266cbfc87c227f2e5722eba62b3b9";
+    hash = "sha256-VZ1hJETzBnkQLRr580heUfCYIQy13mM9UpSj8hREhdM=";
   };
 
   node_modules = fetchBunDeps {
