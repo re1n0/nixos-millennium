@@ -10,13 +10,13 @@
 starlight.buildStarlightPlugin (finalAttrs: {
   pname = "size-on-disk";
 
-  version = "1.4.0";
+  version = "1.4.1";
 
   src = fetchFromGitHub {
     owner = "k0d13";
     repo = "steam-size-on-disk";
     rev = "v${finalAttrs.version}";
-    hash = "sha256-GZFhaT3h5BtZLuYcykETIF3ObYcWuFjvotK5KJyiXoQ=";
+    hash = "sha256-CcgXDhot7F/a0w7ny1B2npmJq90tvkcwIIHLg4t2VWg=";
   };
 
   nativeBuildInputs = [
@@ -33,7 +33,7 @@ starlight.buildStarlightPlugin (finalAttrs: {
       src
       ;
     fetcherVersion = 4;
-    hash = "sha256-gJDFa4e7CQWBuc84nIGR0VoGFkoTcVPSj10lJfLgbzQ=";
+    hash = "sha256-RYPC+T/nScPeh0+wu6lxVkzE4OcCdc8idG5KTJFElyo=";
   };
 
   meta = {
