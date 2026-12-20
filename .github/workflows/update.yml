@@ -87,7 +87,7 @@ jobs:
         run: nix run 'nixpkgs#nix-update' -- --flake --commit 'size-on-disk'
 
       - name: Update steam-native-notify
-        run: nix run 'nixpkgs#nix-update' -- --flake --commit --custom-dep node_modules --version=branch 'steam-native-notifications'
+        run: nix run 'nixpkgs#nix-update' -- --flake --commit --custom-dep node_modules 'steam-native-notifications'
 
       - name: Update steam-wrapped
         run: nix run 'nixpkgs#nix-update' -- --flake --commit 'steam-wrapped'

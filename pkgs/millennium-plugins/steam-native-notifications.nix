@@ -7,7 +7,7 @@
   nodejs,
   libnotify,
 }: let
-  version = "latest-unstable-2026-12-20";
+  version = "0.2.0";
 
   src = fetchFromGitHub {
     owner = "tyvsmith";
