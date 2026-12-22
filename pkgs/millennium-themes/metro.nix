@@ -5,13 +5,13 @@
 }:
 stdenvNoCC.mkDerivation {
   pname = "metro-steam";
-  version = "0-unstable-2026-12-19";
+  version = "0-unstable-2026-12-21";
 
   src = fetchFromGitHub {
     owner = "RoseTheFlower";
     repo = "MetroSteam";
-    rev = "ae51cccf9fb9c96f746578669ecdef15740c1b73";
-    hash = "sha256-DRvnwKGxju0XyT1KqiOSFHST28SLtO1vG1hYoGPkcZk=";
+    rev = "5c7d71b31d2610565c724b2246866158e5ae6ba9";
+    hash = "sha256-0lys8kXjAHcW5nO42+EWvebN1CoH4ae/r+b+dLOoMoA=";
   };
 
   installPhase = ''
