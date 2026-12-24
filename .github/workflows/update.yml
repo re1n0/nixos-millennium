@@ -47,6 +47,9 @@ jobs:
       - name: Update space
         run: nix run 'nixpkgs#nix-update' -- --flake --commit --version=branch 'space'
       
+      - name: Update global-launch-options
+        run: nix run 'nixpkgs#nix-update' -- --flake --commit 'global-launch-options'
+
       - name: Update gratitude
         run: nix run 'nixpkgs#nix-update' -- --flake --commit 'gratitude'
 
