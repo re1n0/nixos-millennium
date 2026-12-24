@@ -8,7 +8,7 @@
 }:
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "starlight";
-  version = "3.8.0";
+  version = "3.9.0";
   __structuredAttrs = true;
 
   src = fetchFromGitHub {
