@@ -62,7 +62,7 @@ stdenv.mkDerivation (finalAttrs: {
     homepage = "https://github.com/BlafKing/steam-global-launch-options";
     changelog = "https://github.com/BlafKing/steam-global-launch-options/releases/tag/${finalAttrs.src.tag}";
     license = lib.licenses.mit;
-    maintainers = with lib.maintainers; [ mct32 ];
+    maintainers = with lib.maintainers; [ MCT32 ];
     mainProgram = "global_launch_options";
     platforms = lib.platforms.all;
   };
