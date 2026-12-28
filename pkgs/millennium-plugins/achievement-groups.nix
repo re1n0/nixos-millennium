@@ -7,19 +7,19 @@
   fetchFromGitHub,
   rsass,
 }: let
-  version = "2.1.1";
+  version = "2.2.0";
 
   src = fetchFromGitHub {
     owner = "BossSloth";
     repo = "SteamHunter-plugin";
     rev = "v${version}";
-    hash = "sha256-45P4En9PAxeJ9RGWlljuPvzPIjvYg8aOnIcXjs0PM/s=";
+    hash = "sha256-v7Lq25td9bu26Og9RjRcKUO6QZNRLTkytLTmkJddtiw=";
   };
 
   node_modules = fetchBunDeps {
     pname = "achievement-groups-bun-deps";
     inherit version src;
-    hash = "sha256-ZmtyzHZoF3bCHZnuLPxLYifsjhq6qLown2JY2eoZhsc=";
+    hash = "sha256-k8i7pvKEyLghgoZoWmsK3xydMT6u1TEpokbS9tu2Opw=";
   };
 in
   stdenv.mkDerivation {
