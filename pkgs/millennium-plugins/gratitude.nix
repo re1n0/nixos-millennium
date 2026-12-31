@@ -5,13 +5,13 @@
 }:
 buildNpmPackage (finalAttrs: {
   pname = "gratitude";
-  version = "1.5.1";
+  version = "1.6.0";
 
   src = fetchFromGitHub {
     owner = "BlythT";
     repo = "Gratitude-Millennium-Plugin";
     tag = "v${finalAttrs.version}";
-    hash = "sha256-OxI6JE45lnRO16OgIeum2k7lCbCLjIj2BHkMGMFTD4Q=";
+    hash = "sha256-EcbVkUNIVfBrg3ynNsb7DBIylXbY9suSCrgP2UMvhoc=";
   };
 
   npmDepsHash = "sha256-SZRuZ6voZe0ij20cxp1ar/1Ju1yXkpTKAp2n1fhDX1E=";
