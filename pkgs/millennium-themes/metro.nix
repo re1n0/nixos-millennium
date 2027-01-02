@@ -10,7 +10,7 @@ stdenvNoCC.mkDerivation {
   src = fetchFromGitHub {
     owner = "RoseTheFlower";
     repo = "MetroSteam";
-    rev = "dc2d27fa640808f5012576f0c286fd745ea7b0f1";
+    rev = "c64d6d42d72996b9ea7510d675f8e6c788b19e0c";
     hash = "sha256-xZkGZfVqLcC1bQunGoqTqo6XOKhyBKCUCHEjoO4YElU=";
   };
 
